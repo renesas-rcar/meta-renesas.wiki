@@ -31,9 +31,9 @@ systemd | 244.3
 
 * R-Car Gen3 Evaluation Software Packages for Yocto v3.21.0 and Wayland 1.18.0/Weston 8.0.0:
    * Evaluation Multimedia and Graphics library:  
-   T.B.D.
+   [R-Car_Gen3_Series_Evaluation_Software_Package_for_Linux-weston8-20191206.zip](https://www.renesas.com/br/en/software/D6004336.html)
    * Evaluation related Linux drivers:  
-   T.B.D.
+   [R-Car_Gen3_Series_Evaluation_Software_Package_of_Linux_Drivers-weston8-20191021.zip](https://www.renesas.com/br/en/software/D6004337.html)
 
 To download all layers:
 
