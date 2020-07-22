@@ -25,7 +25,7 @@ Wayland/Weston | 1.18.0/8.0.0
 mesa| 20.0.2
 libdrm | 2.4.100
 GStreamer | 1.16.2
-Kernel Ver | LTSI 4.14.75 (BSP v3.9.7)
+Kernel Ver | LTSI 4.14.75 (BSP v3.9.9)
 glibc | 2.31
 systemd | 244.3
 
