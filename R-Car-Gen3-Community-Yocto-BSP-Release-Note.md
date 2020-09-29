@@ -1,6 +1,7 @@
 **Table of Contents**
 =================
 
+* [Yocto v4.1.0   Yocto Project 3.1.2](#yocto-v410--yocto-project-312)
 * [Yocto v3.21.0   Yocto Project 3.1](#yocto-v3210--yocto-project-31)
 * [Yocto v3.21.0   Yocto Project 3.0](#yocto-v3210--yocto-project-30)
    * [Yocto Project 3.0 release (Tag: yocto-3.0)](#yocto-project-30-release-tag-yocto-30)
@@ -13,6 +14,34 @@
 * [Yocto v3.9.0   Yocto Project 2.5.1](#yocto-v390--yocto-project-251)
 
 ***
+
+# Yocto v4.1.0 + Yocto Project 3.1.2
+
+Community Yocto BSP package v4.1.0 based on YP3.1.2 (Dunfell).
+
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 9.3
+Wayland/Weston | 1.18.0/8.0.0
+mesa| 20.0.2
+libdrm | 2.4.101
+GStreamer | 1.16.2
+Kernel Ver | LTSI 5.4.0 (BSP v4.0.0)
+glibc | 2.31
+systemd | 244.3
+
+* R-Car Gen3 Evaluation Software Packages for Yocto v4.1.0 and Wayland 1.18.0/Weston 8.0.0:
+   * Evaluation Multimedia and Graphics library:  
+   [R-Car_Gen3_Series_Evaluation_Software_Package_for_Linux-weston8-20200923.zip](https://www.renesas.com/us/en/software/D6004599.html)
+   * Evaluation related Linux drivers:  
+   [R-Car_Gen3_Series_Evaluation_Software_Package_of_Linux_Drivers-weston8-20200923.zip](https://www.renesas.com/us/en/software/D6004600.html)
+
+To download all layers:
+
+```bash
+repo init -b master -m dunfell-dev_v4.1.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
 
 # Yocto v3.21.0 + Yocto Project 3.1
 
