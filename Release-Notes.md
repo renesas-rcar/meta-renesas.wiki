@@ -66,6 +66,7 @@ Since Yocto Project 2.6, the `Image-` prefix was removed from the device tree na
 
 | SoC | DDR | U-Boot/IPL |Device tree|
 | ------ | ------ | ------ | ------ |
+| M3 | 8GB | bootparam_sa0.srec <br> bl2-m3ulcb.srec <br> cert_header_sa6.srec <br> bl31-m3ulcb.srec <br> tee-m3ulcb.srec <br> u-boot-elf-m3ulcb-2x4g.srec | Image-r8a7796-m3ulcb-2x4g.dtb |
 | M3 | 2GB | bootparam_sa0.srec <br> bl2-m3ulcb.srec <br> cert_header_sa6.srec <br> bl31-m3ulcb.srec <br> tee-m3ulcb.srec <br> u-boot-elf.srec | Image-r8a7796-m3ulcb.dtb |
 
 ## R-Car Starter Kit pro (M3NULCB)
