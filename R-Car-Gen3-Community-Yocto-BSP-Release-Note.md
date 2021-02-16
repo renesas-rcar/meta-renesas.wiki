@@ -1,7 +1,7 @@
 **Table of Contents**
 =================
 
-* [Yocto v4.7.0   Yocto Project 3.1.4](#yocto-v410--yocto-project-314)
+* [Yocto v4.7.0   Yocto Project 3.1.4](#yocto-v470--yocto-project-314)
 * [Yocto v4.1.0   Yocto Project 3.1.2](#yocto-v410--yocto-project-312)
 * [Yocto v3.21.0   Yocto Project 3.1](#yocto-v3210--yocto-project-31)
 * [Yocto v3.21.0   Yocto Project 3.0](#yocto-v3210--yocto-project-30)
