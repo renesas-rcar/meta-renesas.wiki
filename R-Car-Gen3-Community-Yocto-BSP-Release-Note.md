@@ -54,7 +54,7 @@ Community Yocto BSP package v4.7.0 based on YP3.2.2 (Gatesgarth).
 **Software**|**Revision**
 -----|-----
 Toolchain gcc-poky | 10.2
-Wayland/Weston | 1.18.0/8.0.0
+Wayland/Weston | 1.18.0/9.0.0
 mesa| 20.1.8
 libdrm | 2.4.102
 GStreamer | 1.16.3
