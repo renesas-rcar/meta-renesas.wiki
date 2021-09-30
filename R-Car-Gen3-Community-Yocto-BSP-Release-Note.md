@@ -1,6 +1,7 @@
 **Table of Contents**
 =================
 
+* [Yocto v5.1.0   Yocto Project 3.3](#yocto-v510--yocto-project-33)
 * [Yocto v5.1.0   Yocto Project 3.2.3](#yocto-v510--yocto-project-323)
 * [Yocto v5.1.0   Yocto Project 3.1.4](#yocto-v510--yocto-project-314)
 * [Yocto v4.16.1   Yocto Project 3.1.3](#yocto-v4161--yocto-project-313)
@@ -58,6 +59,28 @@ $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <pat
 [rcar Linux Drivers]: https://www.renesas.com/us/en/solutions/automotive/rcar-download/rcar-demoboard-2.html
 
 ***
+
+# Yocto v5.1.0 + Yocto Project 3.3
+
+Community Yocto BSP package v5.1.0 based on YP3.3 (hardknott).
+
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 10.2
+Wayland/Weston | 1.19.0/9.0.0
+mesa| 21.0.1
+libdrm | 2.4.104
+GStreamer | 1.18.4
+Kernel Ver | v5.10 (BSP v5.0.0.rc4)
+glibc | 2.33
+systemd | 247.4
+
+To download all layers:
+
+```bash
+repo init -b master -m hardknott-dev_v5.1.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
 
 # Yocto v5.1.0 + Yocto Project 3.2.3
 
