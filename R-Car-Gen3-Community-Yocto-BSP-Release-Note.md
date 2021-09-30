@@ -1,6 +1,8 @@
 **Table of Contents**
 =================
-* [Yocto v5.5.0   Yocto Project 3.1.8](#yocto-v550--yocto-project-318)
+
+* [Yocto v5.5.0   Yocto Project 3.3.3](#yocto-v550--yocto-project-333)
+* [Yocto v5.5.0   Yocto Project 3.18](#yocto-v550--yocto-project-318)
 * [Yocto v5.1.0   Yocto Project 3.3](#yocto-v510--yocto-project-33)
 * [Yocto v5.1.0   Yocto Project 3.2.3](#yocto-v510--yocto-project-323)
 * [Yocto v5.1.0   Yocto Project 3.1.4](#yocto-v510--yocto-project-314)
@@ -60,9 +62,31 @@ $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <pat
 
 ***
 
+# Yocto v5.5.0 + Yocto Project 3.3.3
+
+Community Yocto BSP package v5.5.0 based on YP3.3.3 (hardknott).
+
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 10.2
+Wayland/Weston | 1.19.0/9.0.0
+mesa| 21.0.3
+libdrm | 2.4.104
+GStreamer | 1.18.4
+Kernel Ver | v5.10.41 (BSP v5.1.2)
+glibc | 2.33
+systemd | 247.6
+
+To download all layers:
+
+```bash
+repo init -b master -m hardknott-dev_v5.5.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
+
 # Yocto v5.5.0 + Yocto Project 3.1.8
 
-Community Yocto BSP package v5.5.0 based on YP3.1.8 (hardknott).
+Community Yocto BSP package v5.5.0 based on YP3.1.8 (dunfell).
 
 **Software**|**Revision**
 -----|-----
