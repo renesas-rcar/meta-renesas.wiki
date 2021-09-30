@@ -2,7 +2,7 @@
 =================
 
 * [Yocto v5.5.0   Yocto Project 3.3.3](#yocto-v550--yocto-project-333)
-* [Yocto v5.5.0   Yocto Project 3.18](#yocto-v550--yocto-project-318)
+* [Yocto v5.5.0   Yocto Project 3.1.8](#yocto-v550--yocto-project-318)
 * [Yocto v5.1.0   Yocto Project 3.3](#yocto-v510--yocto-project-33)
 * [Yocto v5.1.0   Yocto Project 3.2.3](#yocto-v510--yocto-project-323)
 * [Yocto v5.1.0   Yocto Project 3.1.4](#yocto-v510--yocto-project-314)
