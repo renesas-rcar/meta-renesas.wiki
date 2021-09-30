@@ -1,6 +1,7 @@
 **Table of Contents**
 =================
 
+* [Yocto v4.15.0   Yocto Project 3.1.3](#yocto-v4150--yocto-project-313)
 * [Yocto v4.14.0   Yocto Project 3.1.3](#yocto-v4140--yocto-project-313)
 * [Yocto v4.13.1   Yocto Project 3.1.3](#yocto-v4131--yocto-project-313)
 * [Yocto v4.12.0   Yocto Project 3.1.3](#yocto-v4120--yocto-project-313)
@@ -54,9 +55,31 @@ $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <pat
 
 ***
 
+# Yocto v4.15.0 + Yocto Project 3.1.3
+
+Community Yocto BSP package v4.15.0 based on YP3.1.3 (Dunfell).
+
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 9.3
+Wayland/Weston | 1.18.0/8.0.0
+mesa| 20.0.2
+libdrm | 2.4.101
+GStreamer | 1.16.2
+Kernel Ver | v5.10 (BSP v5.0.0.rc5)
+glibc | 2.31
+systemd | 244.3
+
+To download all layers:
+
+```bash
+repo init -b master -m dunfell_v4.15.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
+
 # Yocto v4.14.0 + Yocto Project 3.1.3
 
-Community Yocto BSP package v4.13.1 based on YP3.1.3 (Dunfell).
+Community Yocto BSP package v4.14.0 based on YP3.1.3 (Dunfell).
 
 **Software**|**Revision**
 -----|-----
