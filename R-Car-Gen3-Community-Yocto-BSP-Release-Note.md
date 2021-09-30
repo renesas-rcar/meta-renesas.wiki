@@ -1,6 +1,7 @@
 **Table of Contents**
 =================
 
+* [Yocto v5.1.0   Yocto Project 3.2.3](#yocto-v510--yocto-project-323)
 * [Yocto v5.1.0   Yocto Project 3.1.4](#yocto-v510--yocto-project-314)
 * [Yocto v4.16.1   Yocto Project 3.1.3](#yocto-v4161--yocto-project-313)
 * [Yocto v4.16.0   Yocto Project 3.1.3](#yocto-v4160--yocto-project-313)
@@ -57,6 +58,28 @@ $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <pat
 [rcar Linux Drivers]: https://www.renesas.com/us/en/solutions/automotive/rcar-download/rcar-demoboard-2.html
 
 ***
+
+# Yocto v5.1.0 + Yocto Project 3.2.3
+
+Community Yocto BSP package v5.1.0 based on YP3.2.3 (gatesgarth).
+
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 10.2
+Wayland/Weston | 1.18.0/9.0.0
+mesa| 20.1.8
+libdrm | 2.4.102
+GStreamer | 1.16.3
+Kernel Ver | v5.10 (BSP v5.0.0.rc4)
+glibc | 2.32
+systemd | 246.9
+
+To download all layers:
+
+```bash
+repo init -b master -m gatesgarth-dev_v5.1.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
 
 # Yocto v5.1.0 + Yocto Project 3.1.4
 
