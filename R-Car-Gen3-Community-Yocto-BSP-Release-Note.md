@@ -1,7 +1,7 @@
 **Table of Contents**
 =================
 
-* [Yocto v4.11.0   Yocto Project 3.1.3](#yocto-v4110--yocto-project-313)
+* [Yocto v4.11.1   Yocto Project 3.1.3](#yocto-v4111--yocto-project-313)
 * [Yocto v4.10.0   Yocto Project 3.1.3](#yocto-v4100--yocto-project-313)
 * [Yocto v4.9.0   Yocto Project 3.1.3](#yocto-v490--yocto-project-313)
 * [Yocto v4.7.0   Yocto Project 3.2.2](#yocto-v470--yocto-project-322)
@@ -50,7 +50,7 @@ $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <pat
 
 ***
 
-# Yocto v4.11.0 + Yocto Project 3.1.3
+# Yocto v4.11.1 + Yocto Project 3.1.3
 
 Community Yocto BSP package v4.11.0 based on YP3.1.3 (Dunfell).
 
@@ -68,7 +68,7 @@ systemd | 244.3
 To download all layers:
 
 ```bash
-repo init -b master -m dunfell_v4.11.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo init -b master -m dunfell_v4.11.1.xml -u https://github.com/renesas-rcar/rcar-manifest.git
 repo sync
 ```
 
