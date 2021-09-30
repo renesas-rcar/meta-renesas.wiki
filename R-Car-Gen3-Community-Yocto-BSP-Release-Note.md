@@ -58,7 +58,7 @@ To install them into the correct place in the Yocto BSP, a copy script is used.
 $ cd ./meta-renesas
 $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <path to the folder containing the packages>
 ```
-[rcar Linux Drivers]: https://www.renesas.com/us/en/solutions/automotive/rcar-download/rcar-demoboard-2.html
+[rcar Linux Drivers]: https://www.renesas.com/us/en/application/automotive/r-car-h3-m3-documents-software
 
 ***
 
