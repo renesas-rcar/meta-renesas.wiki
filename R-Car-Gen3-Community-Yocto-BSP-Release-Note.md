@@ -1,6 +1,7 @@
 **Table of Contents**
 =================
 
+* [Yocto v5.5.0   Yocto Project 3.4](#yocto-v550--yocto-project-34)
 * [Yocto v5.5.0   Yocto Project 3.3.3](#yocto-v550--yocto-project-333)
 * [Yocto v5.5.0   Yocto Project 3.1.8](#yocto-v550--yocto-project-318)
 * [Yocto v5.1.0   Yocto Project 3.3](#yocto-v510--yocto-project-33)
@@ -61,6 +62,28 @@ $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <pat
 [rcar Linux Drivers]: https://www.renesas.com/us/en/application/automotive/r-car-h3-m3-documents-software
 
 ***
+
+# Yocto v5.5.0 + Yocto Project 3.4
+
+Community Yocto BSP package v5.5.0 based on YP3.4 (honister).
+
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 11.2.0
+Wayland/Weston | 1.19.0/9.0.0
+mesa| 21.2.1
+libdrm | 2.4.107
+GStreamer | 1.18.4
+Kernel Ver | v5.10.41 (BSP v5.1.2)
+glibc | 2.34
+systemd | 249.3
+
+To download all layers:
+
+```bash
+repo init -b master -m honister-dev_v5.5.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
 
 # Yocto v5.5.0 + Yocto Project 3.3.3
 
