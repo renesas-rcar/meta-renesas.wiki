@@ -20,7 +20,7 @@
 * [Yocto v4.7.0   Yocto Project 3.2.2](#yocto-v470--yocto-project-322)
 * [Yocto v4.7.0   Yocto Project 3.1.4](#yocto-v470--yocto-project-314)
 * [Yocto v4.1.0   Yocto Project 3.1.2](#yocto-v410--yocto-project-312)
-* [Yocto v3.21.0   Yocto Project 3.1](#yocto-v3210--yocto-project-31)
+* [Yocto v3.21.0   Yocto Project 3.1.11](#yocto-v3210--yocto-project-3111)
 * [Yocto v3.21.0   Yocto Project 3.0](#yocto-v3210--yocto-project-30)
    * [Yocto Project 3.0 release (Tag: yocto-3.0)](#yocto-project-30-release-tag-yocto-30)
    * [Yocto Project 3.0 Milestone 2 (Tag: M2)](#yocto-project-30-milestone-2-tag-m2)
@@ -482,20 +482,20 @@ repo init -b master -m dunfell-dev_v4.1.0.xml -u https://github.com/renesas-rcar
 repo sync
 ```
 
-# Yocto v3.21.0 + Yocto Project 3.1
+# Yocto v3.21.0 + Yocto Project 3.1.11
 
-Community Yocto BSP package v3.21.0 based on YP3.1 (Dunfell).
+Community Yocto BSP package v3.21.0 based on YP3.1.11 (Dunfell).
 
 **Software**|**Revision**
 -----|-----
-Toolchain gcc-poky | 9.3
+Toolchain gcc-poky | 9.3.0
 Wayland/Weston | 1.18.0/8.0.0
 mesa| 20.0.2
-libdrm | 2.4.100
-GStreamer | 1.16.2
+libdrm | 2.4.101
+GStreamer | 1.16.3
 Kernel Ver | LTSI 4.14.75 (BSP v3.9.9)
 glibc | 2.31
-systemd | 244.3
+systemd | 244.5
 
 To download all layers:
 
