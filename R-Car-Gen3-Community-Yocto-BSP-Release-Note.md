@@ -1,6 +1,7 @@
 **Table of Contents**
 =================
 
+* [Yocto v5.9.0   Yocto Project 3.1.13](#yocto-v590--yocto-project-3113)
 * [Yocto v5.5.0   Yocto Project 3.4](#yocto-v550--yocto-project-34)
 * [Yocto v5.5.0   Yocto Project 3.3.3](#yocto-v550--yocto-project-333)
 * [Yocto v5.5.0   Yocto Project 3.1.8](#yocto-v550--yocto-project-318)
@@ -62,6 +63,26 @@ $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <pat
 [rcar Linux Drivers]: https://www.renesas.com/us/en/application/automotive/r-car-h3-m3-documents-software
 
 ***
+# Yocto v5.9.0 + Yocto Project 3.1.13
+
+Community Yocto BSP package v5.9.0 based on YP3.1.13 (dunfell).
+
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 9.3.0
+Wayland/Weston | 1.18.0/8.0.0
+libdrm | 2.4.101
+GStreamer | 1.16.3
+Kernel Ver | v5.10.41 (BSP v5.1.4)
+glibc | 2.31
+systemd | 244.5
+
+To download all layers:
+
+```bash
+repo init -b master -m dunfell-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
 
 # Yocto v5.5.0 + Yocto Project 3.4
 
