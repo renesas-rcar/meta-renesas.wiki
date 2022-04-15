@@ -2,7 +2,7 @@
 =================
 
 * [Yocto v5.9.0   Yocto Project 3.4.1](#yocto-v590--yocto-project-341)
-* [Yocto v5.9.0   Yocto Project 3.1.14](#yocto-v590--yocto-project-3114)
+* [Yocto v5.9.0   Yocto Project 3.1.15](#yocto-v590--yocto-project-3115)
 * [Yocto v5.5.0   Yocto Project 3.4](#yocto-v550--yocto-project-34)
 * [Yocto v5.5.0   Yocto Project 3.3.3](#yocto-v550--yocto-project-333)
 * [Yocto v5.5.0   Yocto Project 3.1.8](#yocto-v550--yocto-project-318)
@@ -85,9 +85,9 @@ repo init -b master -m honister-dev_v5.9.0.xml -u https://github.com/renesas-rca
 repo sync
 ```
 
-# Yocto v5.9.0 + Yocto Project 3.1.14
+# Yocto v5.9.0 + Yocto Project 3.1.15
 
-Community Yocto BSP package v5.9.0 based on YP3.1.14 (dunfell).
+Community Yocto BSP package v5.9.0 based on YP3.1.15 (dunfell).
 
 **Software**|**Revision**
 -----|-----
