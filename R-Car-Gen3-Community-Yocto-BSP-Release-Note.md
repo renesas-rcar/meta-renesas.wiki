@@ -1,6 +1,7 @@
 **Table of Contents**
 =================
 
+* [Yocto v5.9.0   Yocto Project 3.1.17](#yocto-v590--yocto-project-3117)
 * [Yocto v5.9.0   Yocto Project 4.0.1](#yocto-v590--yocto-project-401)
 * [Yocto v5.9.0   Yocto Project 3.1.16](#yocto-v590--yocto-project-3116)
 * [Yocto v5.9.0   Yocto Project 4.0](#yocto-v590--yocto-project-40)
@@ -67,6 +68,29 @@ $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <pat
 [rcar Linux Drivers]: https://www.renesas.com/us/en/application/automotive/r-car-h3-m3-documents-software
 
 ***
+# Yocto v5.9.0 + Yocto Project 3.1.17
+
+Community Yocto BSP package v5.9.0 based on YP3.1.17 (dunfell).
+
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 9.3.0
+Wayland/Weston | 1.18.0/8.0.0
+libdrm | 2.4.101
+GStreamer | 1.16.3
+Kernel Ver | v5.10.41 (BSP v5.1.4)
+glibc | 2.31
+systemd | 244.5
+
+To download all layers:
+
+```bash
+repo init -b master -m dunfell-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
+
+From this version, kernel-module-vspmif is renamed to kernel-module-vspm-if to match the module name (vspm_if.ko).
+ 
 # Yocto v5.9.0 + Yocto Project 4.0.1
 
 Community Yocto BSP package v5.9.0 based on YP4.0.1 (kirkstone).
@@ -87,6 +111,8 @@ To download all layers:
 repo init -b master -m kirkstone-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
 repo sync
 ```
+
+From this version, kernel-module-vspmif is renamed to kernel-module-vspm-if to match the module name (vspm_if.ko).
 
 # Yocto v5.9.0 + Yocto Project 3.1.16
 
