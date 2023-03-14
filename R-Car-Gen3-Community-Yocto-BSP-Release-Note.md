@@ -114,7 +114,7 @@ systemd | 251.8
 
 To download all layers:
 ```bash
-repo init -b master -m kirkstone-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo init -b master -m langdale-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
 repo sync
 ```
 
