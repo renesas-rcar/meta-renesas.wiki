@@ -147,7 +147,7 @@ systemd | 253.1
 To download all layers:
 
 ```bash
-repo init -b refs/tags/yocto-4.2.1_v5.9.0 -m kirkstone-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo init -b refs/tags/yocto-4.2.1_v5.9.0 -m mickledore-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
 repo sync
 ```
 
@@ -168,7 +168,7 @@ systemd | 251.8
 To download all layers:
 
 ```bash
-repo init -b refs/tags/yocto-4.2_v5.9.0 -m kirkstone-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo init -b refs/tags/yocto-4.2_v5.9.0 -m mickledore-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
 repo sync
 ```
 
