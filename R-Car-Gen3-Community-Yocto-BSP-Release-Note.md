@@ -1,5 +1,7 @@
 **Table of Contents**
 =================
+* [Yocto v5.9.0   Yocto Project 4.2.3](#yocto-v590--yocto-project-423)
+* [Yocto v5.9.0   Yocto Project 4.0.12](#yocto-v590--yocto-project-4012)
 * [Yocto v5.9.0   Yocto Project 3.1.27](#yocto-v590--yocto-project-3127)
 * [Yocto v5.9.0   Yocto Project 4.2.2](#yocto-v590--yocto-project-422)
 * [Yocto v5.9.0   Yocto Project 4.0.11](#yocto-v590--yocto-project-4011)
@@ -93,6 +95,48 @@ $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <pat
 [rcar Linux Drivers]: https://www.renesas.com/us/en/application/automotive/r-car-h3-m3-documents-software
 
 ***
+# Yocto v5.9.0 + Yocto Project 4.2.3
+
+Community Yocto BSP package v5.9.0 based on YP4.2.3 (mickledore).
+
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 12.3
+Wayland/Weston | 1.21.0/11.0.1
+libdrm | 2.4.115
+GStreamer | 1.22.4
+Kernel Ver | v5.10.41 (BSP v5.1.4.2)
+glibc | 2.37
+systemd | 253.1
+
+To download all layers:
+
+```bash
+repo init -b refs/tags/yocto-4.2.3_v5.9.0 -m mickledore-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
+
+# Yocto v5.9.0 + Yocto Project 4.0.12
+
+Community Yocto BSP package v5.9.0 based on YP4.0.12 (kirkstone).
+
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 11.4
+Wayland/Weston | 1.20.0/10.0.2
+libdrm | 2.4.110
+GStreamer | 1.20.6
+Kernel Ver | v5.10.41 (BSP v5.1.4.2)
+glibc | 2.35
+systemd | 250.5
+
+To download all layers:
+
+```bash
+repo init -b refs/tags/yocto-4.0.12_v5.9.0 -m kirkstone-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
+
 # Yocto v5.9.0 + Yocto Project 3.1.27
 Community Yocto BSP package v5.9.0 based on YP3.1.26 (dunfell).
 **Software**|**Revision**
