@@ -114,7 +114,7 @@ Toolchain gcc-poky | 13.2
 Wayland/Weston | 1.22.0/12.0.2
 libdrm | 2.4.116
 GStreamer | 1.22.7
-Kernel Ver | v5.10.41 (BSP v5.1.4.2)
+Kernel Ver | v5.10.41 (BSP v5.1.4.1)
 glibc | 2.38
 systemd | 254.4
 
@@ -135,7 +135,7 @@ Toolchain gcc-poky | 13.2
 Wayland/Weston | 1.22.0/12.0.2
 libdrm | 2.4.116
 GStreamer | 1.22.6
-Kernel Ver | v5.10.41 (BSP v5.1.4.2)
+Kernel Ver | v5.10.41 (BSP v5.1.4.1)
 glibc | 2.38
 systemd | 254.4
 
