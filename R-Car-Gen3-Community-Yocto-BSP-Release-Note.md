@@ -2,6 +2,7 @@
 =================
 * [Yocto v5.9.0   Yocto Project 4.3.2](#yocto-v590--yocto-project-432)
 * [Yocto v5.9.0   Yocto Project 4.0.16](#yocto-v590--yocto-project-4016)
+* [Yocto v5.9.0   Yocto Project 3.1.31](#yocto-v590--yocto-project-3131)
 * [Yocto v5.9.0   Yocto Project 4.3.1](#yocto-v590--yocto-project-431)
 * [Yocto v5.9.0   Yocto Project 4.0.15](#yocto-v590--yocto-project-4015)
 * [Yocto v5.9.0   Yocto Project 3.1.30](#yocto-v590--yocto-project-3130)
@@ -144,6 +145,24 @@ To download all layers:
 
 ```bash
 repo init -b refs/tags/yocto-4.0.16_v5.9.0 -m kirkstone-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
+
+# Yocto v5.9.0 + Yocto Project 3.1.31
+Community Yocto BSP package v5.9.0 based on YP3.1.31 (dunfell).
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 9.5
+Wayland/Weston | 1.18.0/8.0.0
+libdrm | 2.4.101
+GStreamer | 1.16.3
+Kernel Ver | v5.10.41 (BSP v5.1.4.2)
+glibc | 2.31
+systemd | 244.5
+
+To download all layers:
+```bash
+repo init -b refs/tags/yocto-3.1.31_v5.9.0 -m dunfell-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
 repo sync
 ```
 
