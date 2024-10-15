@@ -1,5 +1,6 @@
 **Table of Contents**
 =================
+* [Yocto v5.9.4   Yocto Project 5.0.4](#yocto-v594--yocto-project-504)
 * [Yocto v5.9.4   Yocto Project 5.0.3](#yocto-v594--yocto-project-503)
 * [Yocto v5.9.4   Yocto Project 5.0.2](#yocto-v594--yocto-project-502)
 * [Yocto v5.9.4   Yocto Project 5.0.1](#yocto-v594--yocto-project-501)
@@ -119,6 +120,24 @@ $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <pat
 [rcar Linux Drivers]: https://www.renesas.com/us/en/application/automotive/r-car-h3-m3-documents-software
 
 ***
+# Yocto v5.9.4 + Yocto Project 5.0.4
+Community Yocto BSP package v5.9.4 based on YP5.0.4 (scarthgap).
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 13.3
+Wayland/Weston | 1.22.0/13.0.1
+libdrm | 2.4.120
+GStreamer | 1.20.3
+Kernel Ver | v5.10.194 (Linux-BSP v5.3.1)
+glibc | 2.39
+systemd | 255.4
+
+To download all layers:
+```bash
+repo init -b refs/tags/yocto-5.0.4_v5.9.4 -m scarthgap-dev_v5.9.4.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
+
 # Yocto v5.9.4 + Yocto Project 5.0.3
 Community Yocto BSP package v5.9.4 based on YP5.0.3 (scarthgap).
 **Software**|**Revision**
