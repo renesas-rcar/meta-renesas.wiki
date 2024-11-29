@@ -1,6 +1,7 @@
 **Table of Contents**
 =================
 * [Yocto v5.9.4   Yocto Project 5.1](#yocto-v594--yocto-project-51)
+* [Yocto v5.9.4   Yocto Project 5.0.5](#yocto-v594--yocto-project-505)
 * [Yocto v5.9.4   Yocto Project 5.0.4](#yocto-v594--yocto-project-504)
 * [Yocto v5.9.4   Yocto Project 5.0.3](#yocto-v594--yocto-project-503)
 * [Yocto v5.9.4   Yocto Project 5.0.2](#yocto-v594--yocto-project-502)
@@ -137,6 +138,24 @@ systemd | 256.5
 To download all layers:
 ```bash
 repo init -b refs/tags/yocto-5.1_v5.9.4 -m styhead-dev_v5.9.4.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
+
+# Yocto v5.9.4 + Yocto Project 5.0.5
+Community Yocto BSP package v5.9.4 based on YP5.0.5 (scarthgap).
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 13.3
+Wayland/Weston | 1.22.0/13.0.1
+libdrm | 2.4.120
+GStreamer | 1.20.3
+Kernel Ver | v5.10.194 (Linux-BSP v5.3.1)
+glibc | 2.39
+systemd | 255.4
+
+To download all layers:
+```bash
+repo init -b refs/tags/yocto-5.0.5_v5.9.4 -m scarthgap-dev_v5.9.4.xml -u https://github.com/renesas-rcar/rcar-manifest.git
 repo sync
 ```
 
