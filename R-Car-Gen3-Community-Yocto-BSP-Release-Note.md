@@ -1,5 +1,6 @@
 **Table of Contents**
 =================
+* [Yocto v5.9.4   Yocto Project 5.1.4](#yocto-v594--yocto-project-514)
 * [Yocto v5.9.4   Yocto Project 5.1.3](#yocto-v594--yocto-project-513)
 * [Yocto v5.9.4   Yocto Project 5.1.2](#yocto-v594--yocto-project-512)
 * [Yocto v5.9.4   Yocto Project 5.1.1](#yocto-v594--yocto-project-511)
@@ -132,6 +133,25 @@ $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <pat
 [rcar Linux Drivers]: https://www.renesas.com/us/en/application/automotive/r-car-h3-m3-documents-software
 
 ***
+# Yocto v5.9.4 + Yocto Project 5.1.4
+Community Yocto BSP package v5.9.4 based on YP5.1.4 (styhead).
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 14.2
+Wayland/Weston | 1.23.1/13.0.3
+libdrm | 2.4.123
+GStreamer | 1.20.3
+Kernel Ver | v5.10.194 (Linux-BSP v5.3.1)
+glibc | 2.40
+systemd | 256.5
+
+To download all layers:
+```bash
+repo init -b refs/tags/yocto-5.1.4_v5.9.4 -m styhead-dev_v5.9.4.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
+
+***
 # Yocto v5.9.4 + Yocto Project 5.1.3
 Community Yocto BSP package v5.9.4 based on YP5.1.3 (styhead).
 **Software**|**Revision**
@@ -146,7 +166,7 @@ systemd | 256.5
 
 To download all layers:
 ```bash
-repo init -b refs/tags/yocto-5.1.2_v5.9.4 -m styhead-dev_v5.9.4.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo init -b refs/tags/yocto-5.1.3_v5.9.4 -m styhead-dev_v5.9.4.xml -u https://github.com/renesas-rcar/rcar-manifest.git
 repo sync
 ```
 
