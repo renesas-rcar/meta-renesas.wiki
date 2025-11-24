@@ -24,6 +24,7 @@
 * [Yocto v5.9.4   Yocto Project 5.0.2](#yocto-v594--yocto-project-502)
 * [Yocto v5.9.4   Yocto Project 5.0.1](#yocto-v594--yocto-project-501)
 * [Yocto v5.9.4   Yocto Project 5.0](#yocto-v594--yocto-project-50)
+* [Yocto v5.9.0   Yocto Project 4.0.31](#yocto-v590--yocto-project-4031)
 * [Yocto v5.9.0   Yocto Project 4.0.30](#yocto-v590--yocto-project-4030)
 * [Yocto v5.9.0   Yocto Project 4.0.29](#yocto-v590--yocto-project-4029)
 * [Yocto v5.9.0   Yocto Project 4.0.28](#yocto-v590--yocto-project-4028)
@@ -577,6 +578,27 @@ systemd | 255.4
 To download all layers:
 ```bash
 repo init -b refs/tags/yocto-5.0_v5.9.4 -m scarthgap-dev_v5.9.4.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
+
+# Yocto v5.9.0 + Yocto Project 4.0.31
+
+Community Yocto BSP package v5.9.0 based on YP4.0.31 (kirkstone).
+
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 11.5
+Wayland/Weston | 1.20.0/10.0.2
+libdrm | 2.4.110
+GStreamer | 1.20.3
+Kernel Ver | v5.10.41 (BSP v5.1.4.2)
+glibc | 2.35
+systemd | 250.14
+
+To download all layers:
+
+```bash
+repo init -b refs/tags/yocto-4.0.31_v5.9.0 -m kirkstone-dev_v5.9.0.xml -u https://github.com/renesas-rcar/rcar-manifest.git
 repo sync
 ```
 
