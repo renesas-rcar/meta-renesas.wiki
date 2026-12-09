@@ -1,6 +1,7 @@
 **Table of Contents**
 =================
 * [Yocto v5.9.13  Yocto Project 6.1](#yocto-v5913--yocto-project-61)
+* [Yocto v5.9.4   Yocto Project 6.0.5](#yocto-v594--yocto-project-605)
 * [Yocto v5.9.4   Yocto Project 6.0.4](#yocto-v594--yocto-project-604)
 * [Yocto v5.9.4   Yocto Project 6.0.3](#yocto-v594--yocto-project-603)
 * [Yocto v5.9.4   Yocto Project 6.0.2](#yocto-v594--yocto-project-602)
@@ -173,7 +174,7 @@ $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <pat
 
 ***
 # Yocto v5.9.13 + Yocto Project 6.1
-Community Yocto BSP package v5.9.13 based on YP6.1 (wrynose).
+Community Yocto BSP package v5.9.13 based on YP6.1 (blacksail).
 **Software**|**Revision**
 -----|-----
 Toolchain gcc-poky | 16.2
@@ -187,6 +188,24 @@ systemd | 261.3
 To download all layers:
 ```bash
 repo init -b refs/tags/yocto-6.1_v5.9.13 -m blacksail-dev_v5.9.13.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
+
+# Yocto v5.9.4 + Yocto Project 6.0.5
+Community Yocto BSP package v5.9.4 based on YP6.0.5 (wrynose).
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 15.3
+Wayland/Weston | 1.24.0/14.0.2
+libdrm | 2.4.131
+GStreamer | 1.20.3
+Kernel Ver | v5.10.194 (Linux-BSP v5.3.1)
+glibc | 2.43
+systemd | 259.5
+
+To download all layers:
+```bash
+repo init -b refs/tags/yocto-6.0.5_v5.9.4 -m wrynose-dev_v5.9.4.xml -u https://github.com/renesas-rcar/rcar-manifest.git
 repo sync
 ```
 
