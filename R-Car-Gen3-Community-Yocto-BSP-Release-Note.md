@@ -1,5 +1,6 @@
 **Table of Contents**
 =================
+* [Yocto v5.9.13  Yocto Project 6.1.1](#yocto-v5913--yocto-project-611)
 * [Yocto v5.9.13  Yocto Project 6.1](#yocto-v5913--yocto-project-61)
 * [Yocto v5.9.4   Yocto Project 6.0.5](#yocto-v594--yocto-project-605)
 * [Yocto v5.9.4   Yocto Project 6.0.4](#yocto-v594--yocto-project-604)
@@ -173,6 +174,24 @@ $ sh meta-rcar-gen3/docs/sample/copyscript/copy_evaproprietary_softwares.sh <pat
 [rcar Linux Drivers]: https://www.renesas.com/us/en/application/automotive/r-car-h3-m3-documents-software
 
 ***
+# Yocto v5.9.13 + Yocto Project 6.1.1
+Community Yocto BSP package v5.9.13 based on YP6.1.1 (blacksail).
+**Software**|**Revision**
+-----|-----
+Toolchain gcc-poky | 16.2
+Wayland/Weston | 1.26.0/14.0.2
+libdrm | 2.4.134
+GStreamer | 1.20.3
+Kernel Ver | v6.1.166 (Linux-BSP v5.3.10.rc1)
+glibc | 2.44
+systemd | 261.3
+
+To download all layers:
+```bash
+repo init -b refs/tags/yocto-6.1.1_v5.9.13 -m blacksail-dev_v5.9.13.xml -u https://github.com/renesas-rcar/rcar-manifest.git
+repo sync
+```
+
 # Yocto v5.9.13 + Yocto Project 6.1
 Community Yocto BSP package v5.9.13 based on YP6.1 (blacksail).
 **Software**|**Revision**
